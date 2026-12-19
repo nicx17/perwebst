@@ -87,11 +87,11 @@ export default function staticHeaders() {
           fileURLToPath(config.publicDir)
         );
       },
-      'astro:build:done': async ({ logger }) => {
+      'astro:build:done': async ({ dir, logger }) => {
         if (!config.site) {
           throw new Error('static-headers needs `site` in astro.config.mjs.');
         }
-        const clientDir = fileURLToPath(config.build.client);
+        const clientDir = fileURLToPath(dir);
         const publicDir = fileURLToPath(config.publicDir);
         const reportEndpoint = new URL(REPORT_PATH, config.site).toString();
 

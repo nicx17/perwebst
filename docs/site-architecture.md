@@ -58,8 +58,8 @@ Targets: 7:1 for main text, 4.5:1 for everything else (WCAG AA). `tests/unit/sce
 | Static analysis    | CodeQL (weekly and on push)                                                     |
 | Link validation    | Lychee (weekly and on push)                                                     |
 | Dependency updates | Dependabot (weekly, npm and GitHub Actions)                                     |
-| Deploy             | `wrangler deploy` on `main`; deploy runs queue instead of overlapping           |
-| PR previews        | `wrangler versions upload`, which uploads a version without deploying it        |
+| Deploy             | `cf deploy --prebuilt` on `main`; deploy runs queue instead of overlapping      |
+| PR previews        | `cf workers versions create --prebuilt`, uploading a version without deploying  |
 
 ## Caching
 

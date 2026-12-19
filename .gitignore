@@ -27,6 +27,7 @@ Thumbs.db
 dist
 node_modules
 .astro
+.cloudflare
 
 # Runtime logs (PM2)
 logs/
